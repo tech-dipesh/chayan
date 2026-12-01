@@ -2,12 +2,13 @@ import itertools
 import json
 import random
 from collections import Counter
-from src.config import root
+
+from src.config import data
+from src.evaluation.score import norm
 from src.ingest.pages import read_pages
 from src.ingest.tables import read_tables
-from src.evaluation.score import norm
 
-path = root / "data" / "multi_questions.json"
+path = data("multi_questions.json")
 
 def make_multi_questions(n=15):
     if path.exists(): return json.loads(path.read_text())

@@ -2,13 +2,15 @@ import json
 import random
 import re
 from collections import Counter
+
 import ollama
-from src.config import llm, root
+
+from src.config import data, llm
+from src.evaluation.score import norm
 from src.ingest.pages import read_pages
 from src.ingest.tables import read_tables
-from src.evaluation.score import norm
 
-path = root / "data" / "page_questions.json"
+path = data("page_questions.json")
 
 def table_questions(pages, n):
     tables = read_tables(pages)

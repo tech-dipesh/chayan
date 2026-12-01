@@ -1,10 +1,12 @@
 import json
 import random
+
 import ollama
-from src.config import llm, root
+
+from src.config import data, llm
 from src.retrieval.index import load_index
 
-path = root / "data" / "questions.json"
+path = data("questions.json")
 
 def make_questions(n=30):
     if path.exists(): return json.loads(path.read_text())
