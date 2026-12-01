@@ -1,8 +1,8 @@
 [project]
 name = "chayan"
-version = "0.0.1"
+version = "0.0.2"
 requires-python = "==3.11.9"
-dependencies = ["pypdf", "numpy", "ollama", "fonttools"]
+dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit"]
 
 [project.scripts]
 dev = "src.answer.ask:main"
@@ -10,6 +10,7 @@ gate = "src.answer.gate:main"
 eval = "src.evaluation.eval:main"
 failures = "src.evaluation.failures:main"
 train = "src.training.train:main"
+ui = "src.app:run"
 
 [build-system]
 requires = ["hatchling"]

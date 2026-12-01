@@ -109,3 +109,35 @@ Model names live in config.py, so trying another model is one line.
   1 / (60 + rank). Only ranks are used, so the two score scales never need to match.
 
 ask.py currently uses dense only. bm25 and hybrid are used by the evaluation first.
+
+## How it is evaluated
+
+questions.py asks qwen2.5:3b to write one question for each of 30 random chunks (seed 7).
+Each question stores a 100 character evidence span from the middle of its source chunk.
+eval.py runs every question through each chunker and retriever. A search counts as a hit
+if any returned chunk contains the evidence span. Reported: hit@1, hit@3, hit@5, mrr and
+milliseconds per query, saved to data/eval.json.
+
+Known bias: questions come from fixed chunks, so fixed gets a small head start. Level 3
+switches to questions written from whole pages to remove it.
+
+## Problems met and what fixed them
+
+- First chunk was the Financial Summary, not the chairman's statement. PDF page numbers
+  are printed page + 1. Fixed by reading the report's own page headers.
+- pypdf printed a font warning for every page. Fixed by installing fonttools and
+  silencing the pypdf logger.
+- The model said "I am unaware" for a question not in the pages. Correct, but it relies
+  on the prompt alone, so a small model can still bluff.
+
+## Known limits
+
+- Tables are flattened to a row of numbers with the labels far away.
+- No similarity threshold yet, so "I do not know" depends on the prompt.
+- No reranker, one document, pages 5-26 only.
+
+## Next
+
+Level 3: table-aware chunks, page-based questions, and rule-based failure labels such as
+split evidence and table flattened. Levels 4 and 5 add routing, reranking and an
+embedding model fine-tuned on this report.

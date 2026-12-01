@@ -1,18 +1,19 @@
 import json
 import sys
 import time
+
 from src.answer.pipeline import run
-from src.retrieval.bm25 import bm25_search, build
-from src.config import root
-from src.retrieval.hybrid import hybrid_search
-from src.retrieval.index import chunkers, load_index
+from src.config import data
 from src.evaluation.multi_questions import make_multi_questions
 from src.evaluation.page_questions import make_page_questions
 from src.evaluation.questions import make_questions
+from src.evaluation.score import covered, hit_rank, hit_rank_page, summarize
+from src.retrieval.bm25 import bm25_search, build
+from src.retrieval.dense import search
+from src.retrieval.hybrid import hybrid_search
+from src.retrieval.index import chunkers, load_index
 from src.retrieval.rewrite import rewrite
 from src.retrieval.router import pick
-from src.evaluation.score import covered, hit_rank, hit_rank_page, summarize
-from src.retrieval.dense import search
 from src.training.adapter import load_adapter
 
 adapter = load_adapter()
@@ -60,7 +61,7 @@ def main():
             by = {k: mrr_of([r for r, q in zip(ranks, qs) if q.get("kind") == k]) for k in ("prose", "table")}
             print(f"{name:10} {kind:8} {hit[1]:5.2f} {hit[3]:5.2f} {hit[5]:5.2f} {mrr:5.2f} {by['prose']:5.2f} {by['table']:5.2f} {sum(times) / len(times):3.0f}")
             rows.append({"chunker": name, "retriever": kind, "mrr": mrr, "hit": hit, "by_kind": by, "ranks": ranks})
-    (root / "data" / f"eval_{mode}.json").write_text(json.dumps(rows, indent=1))
+    data(f"eval_{mode}.json").write_text(json.dumps(rows, indent=1))
 
 if __name__ == "__main__":
     main()
