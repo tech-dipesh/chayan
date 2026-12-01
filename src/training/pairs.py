@@ -1,8 +1,10 @@
 import json
 import random
+
 import ollama
+
 from src.chunking.table import row_text
-from src.config import llm, root
+from src.config import data, llm
 from src.evaluation.multi_questions import make_multi_questions
 from src.evaluation.page_questions import make_page_questions
 from src.evaluation.score import norm
@@ -10,7 +12,7 @@ from src.ingest.pages import read_pages
 from src.ingest.tables import read_tables
 from src.retrieval.index import load_index
 
-path = root / "data" / "train_pairs.json"
+path = data("train_pairs.json")
 forms = ["What was {} for {}?", "{} in {}", "How much was {} for {}?"]
 
 def banned_answers():

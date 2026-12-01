@@ -1,9 +1,10 @@
 import json
-from src.retrieval.bm25 import build
-from src.config import root
-from src.retrieval.index import load_index
-from src.evaluation.page_questions import make_page_questions
+
 from src.answer.pipeline import gate_score, run
+from src.config import data
+from src.evaluation.page_questions import make_page_questions
+from src.retrieval.bm25 import build
+from src.retrieval.index import load_index
 from src.retrieval.rewrite import rewrite
 
 unaware = [
@@ -31,7 +32,7 @@ def main():
     for c in range(11): print(f"{c:6d}  {sum(s >= c for s in good) / len(good):15.2f}  {sum(s < c for s in bad) / len(bad):16.2f}")
     best = max(range(11), key=lambda c: (sum(s >= c for s in good) + sum(s < c for s in bad), -c))
     print("best cutoff:", best)
-    (root / "data" / "cutoff.json").write_text(json.dumps({"min_score": best, "answerable": good, "unaware": bad}))
+    data("cutoff.json").write_text(json.dumps({"min_score": best, "answerable": good, "unaware": bad}))
 
 if __name__ == "__main__":
     main()

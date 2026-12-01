@@ -2,7 +2,7 @@ import json
 import re
 from collections import Counter
 from src.retrieval.bm25 import bm25_search, build
-from src.config import root
+from src.config import data
 from src.retrieval.hybrid import hybrid_search
 from src.retrieval.index import chunkers, load_index
 from src.evaluation.page_questions import make_page_questions
@@ -42,7 +42,7 @@ def main():
                 count[why] += 1
                 rows.append({"chunker": name, "retriever": kind, "question": q["question"], "page": q["page"], "label": why})
             print(f"{name:10} {kind:8} {sum(count.values()):4} " + " ".join(f"{count[l]:15d}" for l in labels))
-    (root / "data" / "failures.json").write_text(json.dumps(rows, indent=1))
+    data("failures.json").write_text(json.dumps(rows, indent=1))
 
 if __name__ == "__main__":
     main()

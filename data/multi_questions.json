@@ -1,0 +1,212 @@
+[
+ {
+  "question": "What was EBITDA and what was Dividend income for 2024?",
+  "answers": [
+   {
+    "answer": "256,310",
+    "page": 19
+   },
+   {
+    "answer": "715",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Adjusted EBITDA and what was Net fair value gains for 2024?",
+  "answers": [
+   {
+    "answer": "69,579",
+    "page": 19
+   },
+   {
+    "answer": "2,621",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was EBITDA and what was Cash and cash equivalents for 31 December 2025?",
+  "answers": [
+   {
+    "answer": "77,126",
+    "page": 19
+   },
+   {
+    "answer": "141,041",
+    "page": 25
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Equity-settled share-based compensation and what was Dividend income for 2024?",
+  "answers": [
+   {
+    "answer": "20,702",
+    "page": 19
+   },
+   {
+    "answer": "715",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was EBITDA and what was Net fair value gains for 2024?",
+  "answers": [
+   {
+    "answer": "256,310",
+    "page": 19
+   },
+   {
+    "answer": "2,621",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was EBITDA for 2025?",
+  "answers": [
+   {
+    "answer": "3,323",
+    "page": 18
+   },
+   {
+    "answer": "80,357",
+    "page": 19
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Depreciation of right-of-use assets and what was Notes payable for 31 December 2025?",
+  "answers": [
+   {
+    "answer": "1,638",
+    "page": 19
+   },
+   {
+    "answer": "(136,746)",
+    "page": 25
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was EBITDA for 31 December 2025?",
+  "answers": [
+   {
+    "answer": "3,340",
+    "page": 18
+   },
+   {
+    "answer": "77,126",
+    "page": 19
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Equity-settled share-based compensation and what was Net fair value gains for 2025?",
+  "answers": [
+   {
+    "answer": "6,341",
+    "page": 19
+   },
+   {
+    "answer": "2,824",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was EBITDA and what was Net fair value gains for 2024?",
+  "answers": [
+   {
+    "answer": "63,917",
+    "page": 19
+   },
+   {
+    "answer": "2,621",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Equity-settled share-based compensation and what was Net cash for 31 December 2025?",
+  "answers": [
+   {
+    "answer": "5,922",
+    "page": 19
+   },
+   {
+    "answer": "107,145",
+    "page": 25
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was EBITDA and what was Dividend income for 2025?",
+  "answers": [
+   {
+    "answer": "80,357",
+    "page": 19
+   },
+   {
+    "answer": "1,797",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was EBITDA and what was Dividend income for 2025?",
+  "answers": [
+   {
+    "answer": "310,767",
+    "page": 19
+   },
+   {
+    "answer": "1,797",
+    "page": 24
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Depreciation of right-of-use assets for 2025?",
+  "answers": [
+   {
+    "answer": "3,323",
+    "page": 18
+   },
+   {
+    "answer": "6,219",
+    "page": 19
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Adjusted EBITDA and what was Notes payable for 31 December 2025?",
+  "answers": [
+   {
+    "answer": "83,048",
+    "page": 19
+   },
+   {
+    "answer": "(136,746)",
+    "page": 25
+   }
+  ],
+  "kind": "multi"
+ }
+]

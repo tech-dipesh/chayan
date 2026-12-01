@@ -135,9 +135,3 @@ switches to questions written from whole pages to remove it.
 - Tables are flattened to a row of numbers with the labels far away.
 - No similarity threshold yet, so "I do not know" depends on the prompt.
 - No reranker, one document, pages 5-26 only.
-
-## Next
-
-Level 3: table-aware chunks, page-based questions, and rule-based failure labels such as
-split evidence and table flattened. Levels 4 and 5 add routing, reranking and an
-embedding model fine-tuned on this report.
