@@ -1,6 +1,6 @@
 [project]
 name = "chayan"
-version = "0.0.2"
+version = "0.0.3"
 requires-python = "==3.11.9"
 dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit"]
 
@@ -9,6 +9,7 @@ dev = "src.answer.ask:main"
 gate = "src.answer.gate:main"
 eval = "src.evaluation.eval:main"
 failures = "src.evaluation.failures:main"
+report = "src.evaluation.report:main"
 train = "src.training.train:main"
 ui = "src.app:run"
 

@@ -1,9 +1,13 @@
 import math
 import re
 from collections import Counter
+
 import numpy as np
 
-def tokens(text): return re.findall(r"\w+", text.lower())
+
+def stem(w): return w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+
+def tokens(text): return [stem(w) for w in re.findall(r"\w+", text.lower())]
 
 def build(chunks):
     docs = [Counter(tokens(c["text"])) for c in chunks]

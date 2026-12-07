@@ -16,6 +16,7 @@ from src.retrieval.rewrite import rewrite
 from src.retrieval.router import pick
 from src.training.adapter import load_adapter
 
+
 adapter = load_adapter()
 kinds = (("dense+a", "hybrid+a") if adapter is not None else ())
 
@@ -33,13 +34,17 @@ def mrr_of(ranks): return sum(1 / r for r in ranks if r) / len(ranks) if ranks e
 
 def multi():
     qs = make_multi_questions()
+    rows = []
     print(f"{'chunker':10} {'retriever':8} both@5 any@5")
     for name in chunkers:
         chunks, vectors = load_index(name)
         idx = build(chunks)
         for kind in ("dense", "bm25", "hybrid", "split") + kinds:
             got = [covered(retrieve(kind, q["question"], chunks, vectors, idx), q) for q in qs]
-            print(f"{name:10} {kind:8} {sum(g == 2 for g in got) / len(got):7.2f} {sum(g >= 1 for g in got) / len(got):6.2f}")
+            both, one = sum(g == 2 for g in got) / len(got), sum(g >= 1 for g in got) / len(got)
+            print(f"{name:10} {kind:8} {both:7.2f} {one:6.2f}")
+            rows.append({"chunker": name, "retriever": kind, "both": both, "any": one})
+    data("eval_multi.json").write_text(json.dumps(rows, indent=1))
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "chunk"
