@@ -3,22 +3,10 @@ import json
 from src.answer.pipeline import gate_score, run
 from src.config import data
 from src.evaluation.page_questions import make_page_questions
+from src.evaluation.unaware import unaware
 from src.retrieval.bm25 import build
 from src.retrieval.index import load_index
 from src.retrieval.rewrite import rewrite
-
-unaware = [
-    "When was Tencent founded?",
-    "Where is Tencent's headquarters located?",
-    "Who is the chief executive officer of Apple?",
-    "What was Alibaba's revenue in 2025?",
-    "What is the capital of France?",
-    "Which university did Ma Huateng attend?",
-    "What is the weather in Shenzhen today?",
-    "What was Tencent's revenue in 2010?",
-    "Who won the 2022 FIFA World Cup?",
-    "What is the boiling point of water?",
-]
 
 def main():
     chunks, _ = load_index("table")
