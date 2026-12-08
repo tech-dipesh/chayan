@@ -15,6 +15,7 @@ from src.retrieval.bm25 import build
 from src.retrieval.index import load_index
 from src.retrieval.rewrite import rewrite
 
+
 def features(q, hits):
     s = [h["score"] for h in hits] + [0, 0]
     return [s[0], s[0] - s[1], len(q.split())]

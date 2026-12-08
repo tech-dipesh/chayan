@@ -1,5 +1,4 @@
-import src.answer.pipeline as pipeline
-
+from src.answer import pipeline
 
 hits = [{"page": 1, "text": "ebitda"}, {"page": 2, "text": "notes payable"}]
 
