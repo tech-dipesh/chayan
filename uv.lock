@@ -272,13 +272,14 @@ wheels = [
 
 [[package]]
 name = "chayan"
-version = "0.0.1"
+version = "0.0.4"
 source = { editable = "." }
 dependencies = [
     { name = "chromadb" },
     { name = "fonttools" },
     { name = "llama-index-core" },
     { name = "llama-index-embeddings-ollama" },
+    { name = "llama-index-llms-ollama" },
     { name = "llama-index-retrievers-bm25" },
     { name = "llama-index-vector-stores-chroma" },
     { name = "numpy" },
@@ -294,6 +295,7 @@ requires-dist = [
     { name = "fonttools" },
     { name = "llama-index-core" },
     { name = "llama-index-embeddings-ollama" },
+    { name = "llama-index-llms-ollama" },
     { name = "llama-index-retrievers-bm25" },
     { name = "llama-index-vector-stores-chroma" },
     { name = "numpy" },
@@ -884,6 +886,19 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/70/ac/ffc116bac024cb0a54b4d28ca9b421e9a08f408c1fcc0039a36de2c0c97b/llama_index_instrumentation-0.6.0.tar.gz", hash = "sha256:b185c4e28a7f32899c27649cc2e2d7d54267fa2ff0cd43cbe2b5212bae98fe3a", size = 56517, upload-time = "2026-08-29T15:33:16.861Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/02/b5/332eb32835360125fa1c90a4b81c58831c48dded5b8426d44e9acd4bf328/llama_index_instrumentation-0.6.0-py3-none-any.whl", hash = "sha256:9588618b271e6c74e58dc81542ea022547c427f036e7cacb655865c4982610bb", size = 16445, upload-time = "2026-08-29T15:33:15.766Z" },
+]
+
+[[package]]
+name = "llama-index-llms-ollama"
+version = "0.12.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "llama-index-core" },
+    { name = "ollama" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/0e/8e/611ef85e09aeb24dea347b7330fd12d1c24e40ad2a556f9c4ea450946989/llama_index_llms_ollama-0.12.0.tar.gz", hash = "sha256:813262d539dc8e02facf98e3cc3317c2cb8ae858cfb20ab30a4ad09091e4d0ec", size = 9131, upload-time = "2026-11-14T02:18:28.483Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b2/65/83678cd458bf5c6cf998a9a485f8931fd7644621b72d2f6c865400098056/llama_index_llms_ollama-0.12.0-py3-none-any.whl", hash = "sha256:5540c82a395e38db74caeed3d8fb5f4903b8ec12862d3881e6299735dd78b66d", size = 8800, upload-time = "2026-11-14T02:18:27.247Z" },
 ]
 
 [[package]]

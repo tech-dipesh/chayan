@@ -1,8 +1,8 @@
 [project]
 name = "chayan"
-version = "0.0.1"
+version = "0.0.4"
 requires-python = "==3.11.9"
-dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit", "pydantic", "chromadb", "llama-index-core", "llama-index-embeddings-ollama", "llama-index-vector-stores-chroma", "llama-index-retrievers-bm25"]
+dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit", "pydantic", "chromadb", "llama-index-core", "llama-index-llms-ollama", "llama-index-embeddings-ollama", "llama-index-vector-stores-chroma", "llama-index-retrievers-bm25"]
 
 [project.scripts]
 dev = "src.answer.ask:main"
@@ -12,6 +12,7 @@ failures = "src.evaluation.failures:main"
 report = "src.evaluation.report:main"
 train = "src.training.train:main"
 ui = "src.app:run"
+agent = "src.agent.agent:main"
 
 [build-system]
 requires = ["hatchling"]

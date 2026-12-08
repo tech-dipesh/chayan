@@ -2,6 +2,7 @@ import json
 import sys
 import time
 
+from src.agent.eval import main as agent_eval
 from src.answer.pipeline import run
 from src.config import data
 from src.evaluation.multi_questions import make_multi_questions
@@ -50,6 +51,7 @@ def multi():
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "chunk"
     if mode == "multi": return multi()
+    if mode == "agent": return agent_eval()
     qs = make_page_questions() if mode == "page" else make_questions()
     rows = []
     print(f"{'chunker':10} {'retriever':9} hit@1 hit@3 hit@5   mrr prose table  ms")
