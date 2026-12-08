@@ -1,0 +1,212 @@
+[
+ {
+  "question": "What was Others and what was Term deposits and others for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "2,520",
+    "page": 10
+   },
+   {
+    "answer": "304,224",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Others and what was Interest and related expenses for 30 June 2025?",
+  "answers": [
+   {
+    "answer": "1,838",
+    "page": 10
+   },
+   {
+    "answer": "3,134",
+    "page": 15
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Notes payable for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "3,541",
+    "page": 15
+   },
+   {
+    "answer": "(154,021)",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Others and what was Net fair value gains for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "2,520",
+    "page": 10
+   },
+   {
+    "answer": "8,307",
+    "page": 21
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Cash and cash equivalents for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "3,541",
+    "page": 15
+   },
+   {
+    "answer": "206,930",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Net fair value gains for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "3,541",
+    "page": 15
+   },
+   {
+    "answer": "8,307",
+    "page": 21
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Net fair value gains for 2026?",
+  "answers": [
+   {
+    "answer": "3,212",
+    "page": 15
+   },
+   {
+    "answer": "8,872",
+    "page": 21
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Net fair value gains and what was Net cash for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "8,307",
+    "page": 21
+   },
+   {
+    "answer": "58,191",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Borrowings for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "3,541",
+    "page": 15
+   },
+   {
+    "answer": "(298,942)",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Dividend income and what was Borrowings for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "548",
+    "page": 21
+   },
+   {
+    "answer": "(298,942)",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Interest and related expenses and what was Dividend income for 2026?",
+  "answers": [
+   {
+    "answer": "3,212",
+    "page": 15
+   },
+   {
+    "answer": "920",
+    "page": 21
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Others and what was Notes payable for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "2,520",
+    "page": 10
+   },
+   {
+    "answer": "(154,021)",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Dividend income and what was Cash and cash equivalents for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "548",
+    "page": 21
+   },
+   {
+    "answer": "206,930",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Dividend income and what was Notes payable for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "548",
+    "page": 21
+   },
+   {
+    "answer": "(154,021)",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ },
+ {
+  "question": "What was Net fair value gains and what was Term deposits and others for 30 June 2026?",
+  "answers": [
+   {
+    "answer": "8,307",
+    "page": 21
+   },
+   {
+    "answer": "304,224",
+    "page": 22
+   }
+  ],
+  "kind": "multi"
+ }
+]

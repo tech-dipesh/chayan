@@ -1,0 +1,194 @@
+[
+ {
+  "chunker": "fixed",
+  "retriever": "dense",
+  "both": 0.2,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "bm25",
+  "both": 0.4666666666666667,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "hybrid",
+  "both": 0.6,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "split",
+  "both": 0.9333333333333333,
+  "any": 1.0
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "chroma",
+  "both": 0.2,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "li-dense",
+  "both": 0.2,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "li-bm25",
+  "both": 0.6,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "fixed",
+  "retriever": "li-hybrid",
+  "both": 0.4666666666666667,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "dense",
+  "both": 0.26666666666666666,
+  "any": 0.7333333333333333
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "bm25",
+  "both": 0.5333333333333333,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "hybrid",
+  "both": 0.6666666666666666,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "split",
+  "both": 0.9333333333333333,
+  "any": 1.0
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "chroma",
+  "both": 0.26666666666666666,
+  "any": 0.7333333333333333
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "li-dense",
+  "both": 0.26666666666666666,
+  "any": 0.7333333333333333
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "li-bm25",
+  "both": 0.6666666666666666,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "recursive",
+  "retriever": "li-hybrid",
+  "both": 0.5333333333333333,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "table",
+  "retriever": "dense",
+  "both": 0.3333333333333333,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "table",
+  "retriever": "bm25",
+  "both": 0.4,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "table",
+  "retriever": "hybrid",
+  "both": 0.6666666666666666,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "table",
+  "retriever": "split",
+  "both": 0.9333333333333333,
+  "any": 1.0
+ },
+ {
+  "chunker": "table",
+  "retriever": "chroma",
+  "both": 0.3333333333333333,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "table",
+  "retriever": "li-dense",
+  "both": 0.3333333333333333,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "table",
+  "retriever": "li-bm25",
+  "both": 0.4666666666666667,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "table",
+  "retriever": "li-hybrid",
+  "both": 0.5333333333333333,
+  "any": 0.9333333333333333
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "dense",
+  "both": 0.13333333333333333,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "bm25",
+  "both": 0.4666666666666667,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "hybrid",
+  "both": 0.4,
+  "any": 0.8
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "split",
+  "both": 0.8666666666666667,
+  "any": 1.0
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "chroma",
+  "both": 0.13333333333333333,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "li-dense",
+  "both": 0.13333333333333333,
+  "any": 0.6666666666666666
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "li-bm25",
+  "both": 0.6,
+  "any": 0.8666666666666667
+ },
+ {
+  "chunker": "sentence",
+  "retriever": "li-hybrid",
+  "both": 0.3333333333333333,
+  "any": 0.8
+ }
+]

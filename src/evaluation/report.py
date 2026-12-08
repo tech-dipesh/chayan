@@ -2,9 +2,8 @@ import json
 
 from src.config import data
 
-
 docs = ("annual", "interim")
-steps = [("fixed chunks + dense", "fixed", "dense"), ("fixed chunks + bm25", "fixed", "bm25"), ("table chunks + bm25", "table", "bm25"), ("table chunks + dense", "table", "dense"), ("table + dense + adapter", "table", "dense+a")]
+steps = [("fixed chunks + dense", "fixed", "dense"), ("fixed chunks + bm25", "fixed", "bm25"), ("table chunks + bm25", "table", "bm25"), ("table chunks + dense", "table", "dense"), ("table + dense + adapter", "table", "dense+a"), ("table + ChromaDB dense", "table", "chroma"), ("table + LlamaIndex hybrid", "table", "li-hybrid")]
 
 def load(name, d):
     f = data(name, d)

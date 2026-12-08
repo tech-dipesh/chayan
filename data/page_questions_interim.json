@@ -1,0 +1,143 @@
+[
+ {
+  "question": "What was the operating profit for the six months ended 30 June 2026?",
+  "answer": "134,651",
+  "page": 19,
+  "kind": "prose"
+ },
+ {
+  "question": "What type of investments are accounted for using the equity method?",
+  "answer": "investments in associates and joint ventures",
+  "page": 20,
+  "kind": "prose"
+ },
+ {
+  "question": "What additional measures are provided to supplement the Group's financial performance?",
+  "answer": "Non-IFRS financial measures",
+  "page": 17,
+  "kind": "prose"
+ },
+ {
+  "question": "What type of gains or losses are included in (b)?",
+  "answer": "Net (gains)/losses on deemed disposals/disposals of investee companies",
+  "page": 20,
+  "kind": "prose"
+ },
+ {
+  "question": "What is the operating profit for the three months ended 31 March 2026?",
+  "answer": "67,375",
+  "page": 18,
+  "kind": "prose"
+ },
+ {
+  "question": "When was the full Hy3 production version released?",
+  "answer": "July 2026",
+  "page": 7,
+  "kind": "prose"
+ },
+ {
+  "question": "What adjustments are included in the non-IFRS financial measures?",
+  "answer": "Certain non-cash items and certain impact of investment-related transactions",
+  "page": 17,
+  "kind": "prose"
+ },
+ {
+  "question": "What was the fair value of shareholdings in listed investee companies at 30 June 2026?",
+  "answer": "8,307",
+  "page": 21,
+  "kind": "prose"
+ },
+ {
+  "question": "What additional non-IFRS financial measures are presented in the interim report?",
+  "answer": "Operating profit, operating margin, profit for the period, profit attributable to equity holders of the Company, basic EPS and diluted EPS",
+  "page": 17,
+  "kind": "prose"
+ },
+ {
+  "question": "What did the Hy3 preview version deliver?",
+  "answer": "A substantial step-up in performance",
+  "page": 7,
+  "kind": "prose"
+ },
+ {
+  "question": "What was the decrease in the return from investment portfolio?",
+  "answer": "4,738 million",
+  "page": 21,
+  "kind": "prose"
+ },
+ {
+  "question": "What was the fair value of listed investee companies' shareholdings in 30 June 2026?",
+  "answer": "RMB487.2 billion",
+  "page": 21,
+  "kind": "prose"
+ },
+ {
+  "question": "What is the Adjusted EBITDA for the six months ended June 30, 2026?",
+  "answer": "180,989",
+  "page": 16,
+  "kind": "prose"
+ },
+ {
+  "question": "What was Notes payable for 30 June 2026?",
+  "answer": "(154,021)",
+  "label": "Notes payable",
+  "page": 22,
+  "kind": "table"
+ },
+ {
+  "question": "What was Term deposits and others for 31 March 2026?",
+  "answer": "315,895",
+  "label": "Term deposits and others",
+  "page": 22,
+  "kind": "table"
+ },
+ {
+  "question": "What was Interest and related expenses for 30 June 2025?",
+  "answer": "6,346",
+  "label": "Interest and related expenses",
+  "page": 15,
+  "kind": "table"
+ },
+ {
+  "question": "What was Net fair value gains for 2025?",
+  "answer": "1,804",
+  "label": "Net fair value gains",
+  "page": 21,
+  "kind": "table"
+ },
+ {
+  "question": "What was Borrowings for 30 June 2026?",
+  "answer": "(298,942)",
+  "label": "Borrowings",
+  "page": 22,
+  "kind": "table"
+ },
+ {
+  "question": "What was Net cash for 31 March 2026?",
+  "answer": "146,860",
+  "label": "Net cash",
+  "page": 22,
+  "kind": "table"
+ },
+ {
+  "question": "What was Others for 30 June 2025?",
+  "answer": "1,838",
+  "label": "Others",
+  "page": 10,
+  "kind": "table"
+ },
+ {
+  "question": "What was Dividend income for 2025?",
+  "answer": "1,008",
+  "label": "Dividend income",
+  "page": 21,
+  "kind": "table"
+ },
+ {
+  "question": "What was Cash and cash equivalents for 30 June 2026?",
+  "answer": "206,930",
+  "label": "Cash and cash equivalents",
+  "page": 22,
+  "kind": "table"
+ }
+]

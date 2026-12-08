@@ -35,7 +35,7 @@ def prose_questions(pages, n):
         skip = "; ".join(done.get(p["page"], []))
         prompt = f"Read this page. Write one question about a single fact stated in a normal sentence, not in a table. Do not ask about: {skip or 'nothing yet'}. Then give the answer copied word for word from the page, at most 6 words. Reply exactly as:\nQuestion: ...\nAnswer: ...\n\nPage:\n{p['text'][:3500]}"
         reply = ollama.chat(model=llm, messages=[{"role": "user", "content": prompt}], options={"temperature": 0.8})["message"]["content"]
-        m = re.search(r"Question:\s*(.+?)\s*Answer:\s*(.+)", reply, re.S)
+        m = re.search(r"Question:\s*(.+?)\s*Answer:\s*(.+)", reply, re.DOTALL)
         if not m: continue
         q, a = m.group(1).strip(), m.group(2).strip().strip('."')
         key = (p["page"], norm(a))
