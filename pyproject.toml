@@ -1,6 +1,6 @@
 [project]
 name = "chayan"
-version = "0.0.4"
+version = "0.1.1"
 requires-python = "==3.11.9"
 dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit", "pydantic", "chromadb", "llama-index-core", "llama-index-llms-ollama", "llama-index-embeddings-ollama", "llama-index-vector-stores-chroma", "llama-index-retrievers-bm25"]
 
@@ -13,6 +13,7 @@ report = "src.evaluation.report:main"
 train = "src.training.train:main"
 ui = "src.app:run"
 agent = "src.agent.agent:main"
+test = "pytest:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -21,5 +22,15 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src"]
 
+[dependency-groups]
+dev = ["pytest", "pytest-cov"]
+
 [tool.uv]
 link-mode = "copy"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=src --cov-report=term-missing:skip-covered --cov-fail-under=75"
+
+[tool.coverage.run]
+omit = ["src/app.py", "src/server.py", "src/adapter.py", "src/answer/ask.py", "src/answer/gate.py", "src/agent/agent.py", "src/llama/*", "src/training/train.py", "src/training/pairs.py", "src/evaluation/eval.py", "src/evaluation/failures.py", "src/evaluation/report.py", "src/evaluation/questions.py", "src/evaluation/page_questions.py", "src/evaluation/multi_questions.py", "src/retrieval/embed.py", "src/retrieval/dense.py", "src/retrieval/index.py", "src/answer/llm.py", "src/agent/eval.py", "src/ingest/pages.py", "src/chunking/sentence.py"]

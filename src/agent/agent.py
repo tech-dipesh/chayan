@@ -22,9 +22,10 @@ async def ask_agent(agent, question):
 def main():
     agent = make_agent(sys.argv[1] if len(sys.argv) > 1 else "function")
     print("agent ready, empty line to quit")
-    while q := input("\nagent> ").strip():
-        text, used = asyncio.run(ask_agent(agent, q))
-        print(f"{text}\n\ntools: {', '.join(used) or 'none'}")
+    with asyncio.Runner() as runner:
+        while q := input("\nagent> ").strip():
+            text, used = runner.run(ask_agent(agent, q))
+            print(f"{text}\n\ntools: {', '.join(used) or 'none'}")
 
 if __name__ == "__main__":
     main()
