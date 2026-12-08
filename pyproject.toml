@@ -1,6 +1,6 @@
 [project]
 name = "chayan"
-version = "0.1.2"
+version = "0.2.0"
 requires-python = "==3.11.9"
 dependencies = ["pypdf", "numpy", "ollama", "fonttools", "streamlit", "pydantic", "chromadb", "llama-index-core", "llama-index-llms-ollama", "llama-index-embeddings-ollama", "llama-index-vector-stores-chroma", "llama-index-retrievers-bm25", "scikit-learn"]
 
@@ -35,4 +35,4 @@ asyncio_default_fixture_loop_scope = "function"
 addopts = "--cov=src --cov-report=term-missing:skip-covered --cov-fail-under=75"
 
 [tool.coverage.run]
-omit = ["src/app.py", "src/server.py", "src/adapter.py", "src/answer/ask.py", "src/answer/gate.py", "src/agent/agent.py", "src/llama/*", "src/training/train.py", "src/training/pairs.py", "src/evaluation/unaware.py", "src/evaluation/eval.py", "src/evaluation/failures.py", "src/evaluation/report.py", "src/evaluation/questions.py", "src/evaluation/page_questions.py", "src/evaluation/multi_questions.py", "src/retrieval/embed.py", "src/retrieval/dense.py", "src/retrieval/index.py", "src/answer/llm.py", "src/agent/eval.py", "src/ingest/pages.py", "src/chunking/sentence.py"]
+omit = ["src/app.py", "src/answer/ask.py", "src/answer/gate.py", "src/agent/agent.py", "src/llama/*", "src/training/train.py", "src/training/pairs.py", "src/evaluation/unaware.py", "src/evaluation/eval.py", "src/evaluation/failures.py", "src/evaluation/report.py", "src/evaluation/questions.py", "src/evaluation/page_questions.py", "src/evaluation/multi_questions.py", "src/retrieval/embed.py", "src/retrieval/dense.py", "src/retrieval/index.py", "src/answer/llm.py", "src/agent/eval.py", "src/ingest/pages.py", "src/chunking/sentence.py"]
